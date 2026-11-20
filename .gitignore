@@ -4,6 +4,7 @@
 *.png
 *.tga
 /scraps
+/NewFolder
 src/**/bin/
 src/**/obj/
 src/**/.vs/
