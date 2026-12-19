@@ -1,5 +1,18 @@
 # Sterling Systems
 
+## 0.6.2.1
+
+### Additions
+- Added Chinese localization. Again.
+
+### Fixes
+- Updated Sterling Electrics:
+  - Updated generators heat curve. Makes curve into a hump instead of linear and fixes potential div/0 issue.
+- Updated Sterling Tankage:
+  - Added partial provisions for Chemical Propulsion.
+- Updated Sterling Thermals:
+  - Fixed fatal issue due to CRP dependency.
+
 ## 0.6.2
 
 ### Fixes
