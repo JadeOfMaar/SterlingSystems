@@ -1,5 +1,86 @@
 # Sterling Systems
 
+## 0.6.2.1
+
+### Additions
+- Added Chinese localization. Again.
+
+### Fixes
+- Updated Sterling Electrics:
+  - Updated generators heat curve. Makes curve into a hump instead of linear and fixes potential div/0 issue.
+- Updated Sterling Tankage:
+  - Added partial provisions for Chemical Propulsion.
+- Updated Sterling Thermals:
+  - Fixed fatal issue due to CRP dependency.
+
+## 0.6.2
+
+### Fixes
+- Updated Sterling Electrics:
+  - Rebalanced Delta Electro parts. Reduced their mass to 30% of original.
+- Updated Sterling UtilitiesConstruction:
+  - Increaded Global Construction assembly zone size. It was too on-the-nose with the size of the default DIY container and would not allow the container to spawn in it.
+  - Updated the spawn transform name for Sandcastle compatibility. This was leading to a null and spawn krakens.
+- Updated Sterling World Power:
+  - Fixed Iron battery chemistry issue. (The World Power batteries should not receive the mass penalty of this selection.)
+
+### Removals
+- Deprecated Sterling Systems Kerbalism. It is baked into Kerbalism 3.40 or later.
+
+## 0.6.1
+
+### Additions
+- Updated Sterling Agency:
+  - Added upgrade definitions for battery chemistries.
+- Updated Sterling Electrics:
+  - Added/Revised RealBattery chemistries.
+  - Added non-RealBattery chemistries.
+- Updated Sterling Kerbalism:
+  - Added standardized formula for engine radioactivity and tagged missing engines with it.
+- Updated Sterling Utilities:
+  - Added Omniconverter recipes for thermal powered refinement.
+- Updated Sterling UtilitiesConstruction:
+  - Added Global Construction support (assembly space) to inline pads, 25m rocket pad and Construction Field.
+- Updated Sterling World Power:
+  - Added/Revised RealBattery chemistries.
+  - Added non-RealBattery chemistries.
+  - Received custom module for dual axis solar panels and radiators.
+
+### Changes
+- Updated Sterling Kerbalism:
+  - Changed pebble bed reactors' one option to a Configure option.
+- Updated Sterling Engines:
+  - Balance pass on thermal nozzles. Aerospikes and RCS ask for much less ThermalPower. Bell nozzled engines ask for a little more.
+  - Increased thrust of 2.5m TN-DL engine.
+  - Greatly reduced thrust on Olympian ICF engine. Its tiny size (for a Daedalus alike) was letting it be too good. Kerbalism radioactivity would make this unplayable.
+- Updated Sterling Tankage:
+  - Lowered Fluorine boiloff temperature.
+  - Reduced crash tolerances...
+
+### Fixes
+- Updated Sterling Agency:
+  - Centralized B9 tank definitions here. This should fix the tankage and fuel cell problems.
+  - Updated resource: Beryllium.
+- Updated Sterling Engines:
+  - Added missing Community Tech Tree support for most thermal nozzle things.
+  - Fixed thermal nozzle aerospike engines should require IntakeAir by default (when CRP not installed).
+  - Fixed thermal nozzle aerospike engines not ignoring LF for thrust curve. They're not supposed to weaken as LF is used up.
+  - Fixed System Heat module ID mismatch in some engines.
+  - Fixed wet cost of ICF engines.
+  - Removed forgotten patch that caused ThermalPower demand to show up twice in some engines.
+- Updated Sterling Kerbalism:
+  - Fixed erroneous FOR that shouldn't have been there.
+  - Removed WBI resources as the soft dependence thereof, within Kerbalism, is usually not a thing and is a cause for crashes.
+- Updated Sterling Tankage:
+  - Added missing Carbon Monoxide...
+- Updated Sterling Thermals:
+  - Added missing entry for cryo radiator boards to be ignored by Simple Repaint.
+  - Added (a donated) Shabby fix for the flickering issue of the stackable LFRs.
+  - Balance pass on all radiators. They were far too lightweight.
+- Updated Sterling Utilities:
+  - Added Scrap Fizzled Pebbles recipe.
+
+
 ## 0.6
 
 ### Additions
