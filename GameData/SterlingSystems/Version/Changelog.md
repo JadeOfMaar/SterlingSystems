@@ -18,6 +18,7 @@
   - Updated generators heat curve. Makes curve into a hump instead of linear and fixes potential div/0 issue.
 - Updated Sterling Tankage:
   - Added partial provisions for Chemical Propulsion.
+  - Fixed excessive dry cost on 3.75m cryo tank.
 - Updated Sterling Thermals:
   - Fixed fatal issue due to CRP dependency.
 
