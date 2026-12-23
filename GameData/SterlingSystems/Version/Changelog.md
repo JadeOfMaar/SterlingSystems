@@ -1,15 +1,24 @@
 # Sterling Systems
 
-## 0.6.2.1
+## 0.7
 
 ### Additions
-- Added Chinese localization. Again.
+- Added Chinese localization. Again. Does not include parts listed here:
+- Added Sterling Communication:
+  - Parts for use as regular antennas or as beamed power media.
+  - 17 rigid antennas in Microwave type. The baseline.
+  - 17 rigid antennas in Near Infra-red type. The upgrade to these.
+- Updated Sterling World Power:
+  - 12 antennas (capable of gimbal). Kindred to the rigid antennas of Sterling Communication.
+  - 6 parts in Hydro Electric.
+  - Hexagon floor system. (Structural category.) 6 sizes between 3.75m and 60m, and some connective rectangular boards for primitive roads.
 
 ### Fixes
 - Updated Sterling Electrics:
   - Updated generators heat curve. Makes curve into a hump instead of linear and fixes potential div/0 issue.
 - Updated Sterling Tankage:
   - Added partial provisions for Chemical Propulsion.
+  - Fixed excessive dry cost on 3.75m cryo tank.
 - Updated Sterling Thermals:
   - Fixed fatal issue due to CRP dependency.
 
